@@ -1,0 +1,11 @@
+{
+  "id": "brain-plugin",
+  "name": "Brain智能知识管理",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "连接到Brain后端系统，提供智能搜索、问答和知识管理功能",
+  "author": "Brain Team",
+  "authorUrl": "https://github.com/brain-team",
+  "fundingUrl": "https://github.com/sponsors/brain-team",
+  "isDesktopOnly": false
+}

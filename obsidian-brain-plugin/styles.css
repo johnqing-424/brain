@@ -1,0 +1,851 @@
+/* Brain插件样式 */
+
+/* 状态栏样式 */
+.brain-status-bar {
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.brain-status-bar:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-status-bar.brain-connected {
+  color: var(--text-success);
+}
+
+.brain-status-bar.brain-disconnected {
+  color: var(--text-error);
+}
+
+/* 状态模态框样式 */
+.brain-status-info {
+  margin: 16px 0;
+}
+
+.brain-status-connected {
+  color: var(--text-success);
+  font-weight: 500;
+}
+
+.brain-status-disconnected {
+  color: var(--text-error);
+  font-weight: 500;
+}
+
+.brain-status-help {
+  margin: 16px 0;
+  padding: 12px;
+  background-color: var(--background-secondary);
+  border-radius: 6px;
+}
+
+.brain-status-help ul {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.brain-status-buttons {
+  margin-top: 20px;
+}
+
+.brain-system-info {
+  margin: 16px 0;
+}
+
+.brain-stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.brain-stats-table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.brain-stats-table td:first-child {
+  font-weight: 500;
+  width: 40%;
+}
+
+.brain-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.brain-metric-item {
+  padding: 8px 12px;
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+}
+
+.brain-metric-label {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.brain-metric-value {
+  color: var(--text-normal);
+}
+
+.brain-error {
+  color: var(--text-error);
+  font-style: italic;
+}
+
+/* 设置页面样式 */
+.brain-connection-status {
+  margin: 20px 0;
+  padding: 16px;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+}
+
+.brain-status-connected {
+  color: var(--text-success);
+}
+
+.brain-status-disconnected {
+  color: var(--text-error);
+}
+
+.brain-error-hint {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.brain-hotkey-list {
+  margin: 12px 0;
+}
+
+.brain-hotkey-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin: 4px 0;
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+}
+
+.brain-hotkey-name {
+  font-weight: 500;
+}
+
+.brain-hotkey-key {
+  font-family: var(--font-monospace);
+  background-color: var(--background-modifier-border);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+/* 搜索界面样式 */
+.brain-search-container {
+  padding: 16px;
+}
+
+.brain-search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 14px;
+}
+
+.brain-search-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.brain-search-options {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.brain-search-type-btn {
+  padding: 4px 8px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  background-color: var(--background-secondary);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.brain-search-type-btn:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-search-type-btn.active {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.brain-search-results {
+  margin-top: 16px;
+}
+
+.brain-search-result {
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.brain-search-result:hover {
+  background-color: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+}
+
+.brain-result-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-normal);
+}
+
+.brain-result-content {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.brain-result-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8em;
+  color: var(--text-faint);
+}
+
+.brain-result-score {
+  background-color: var(--background-modifier-border);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: var(--font-monospace);
+}
+
+.brain-result-source {
+  font-style: italic;
+}
+
+/* 问答界面样式 */
+.brain-qa-container {
+  padding: 16px;
+}
+
+.brain-qa-input {
+  width: 100%;
+  min-height: 60px;
+  padding: 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  resize: vertical;
+  font-family: var(--font-text);
+}
+
+.brain-qa-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.brain-qa-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.brain-qa-send-btn {
+  padding: 8px 16px;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.brain-qa-send-btn:hover {
+  background-color: var(--interactive-accent-hover);
+}
+
+.brain-qa-send-btn:disabled {
+  background-color: var(--background-modifier-border);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.brain-qa-response {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  border-left: 4px solid var(--interactive-accent);
+}
+
+.brain-qa-answer {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.brain-qa-confidence {
+  display: inline-block;
+  background-color: var(--background-modifier-border);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.brain-qa-sources {
+  margin-top: 12px;
+}
+
+.brain-qa-sources h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.brain-qa-source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.brain-qa-source-item {
+  padding: 6px 12px;
+  margin: 4px 0;
+  background-color: var(--background-primary);
+  border-radius: 4px;
+  font-size: 0.85em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.brain-qa-source-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-qa-related {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.brain-qa-related h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.brain-related-question {
+  display: block;
+  padding: 6px 12px;
+  margin: 4px 0;
+  background-color: var(--background-primary);
+  border-radius: 4px;
+  color: var(--text-normal);
+  text-decoration: none;
+  font-size: 0.85em;
+  transition: background-color 0.2s;
+}
+
+.brain-related-question:hover {
+  background-color: var(--background-modifier-hover);
+  text-decoration: none;
+}
+
+/* 加载状态 */
+.brain-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: var(--text-muted);
+}
+
+.brain-loading::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--background-modifier-border);
+  border-top: 2px solid var(--interactive-accent);
+  border-radius: 50%;
+  animation: brain-spin 1s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes brain-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .brain-search-options {
+    flex-direction: column;
+  }
+  
+  .brain-qa-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .brain-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+ 
+ 
+
+/* 状态栏样式 */
+.brain-status-bar {
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.brain-status-bar:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-status-bar.brain-connected {
+  color: var(--text-success);
+}
+
+.brain-status-bar.brain-disconnected {
+  color: var(--text-error);
+}
+
+/* 状态模态框样式 */
+.brain-status-info {
+  margin: 16px 0;
+}
+
+.brain-status-connected {
+  color: var(--text-success);
+  font-weight: 500;
+}
+
+.brain-status-disconnected {
+  color: var(--text-error);
+  font-weight: 500;
+}
+
+.brain-status-help {
+  margin: 16px 0;
+  padding: 12px;
+  background-color: var(--background-secondary);
+  border-radius: 6px;
+}
+
+.brain-status-help ul {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.brain-status-buttons {
+  margin-top: 20px;
+}
+
+.brain-system-info {
+  margin: 16px 0;
+}
+
+.brain-stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.brain-stats-table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.brain-stats-table td:first-child {
+  font-weight: 500;
+  width: 40%;
+}
+
+.brain-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.brain-metric-item {
+  padding: 8px 12px;
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+}
+
+.brain-metric-label {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.brain-metric-value {
+  color: var(--text-normal);
+}
+
+.brain-error {
+  color: var(--text-error);
+  font-style: italic;
+}
+
+/* 设置页面样式 */
+.brain-connection-status {
+  margin: 20px 0;
+  padding: 16px;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+}
+
+.brain-status-connected {
+  color: var(--text-success);
+}
+
+.brain-status-disconnected {
+  color: var(--text-error);
+}
+
+.brain-error-hint {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.brain-hotkey-list {
+  margin: 12px 0;
+}
+
+.brain-hotkey-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin: 4px 0;
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+}
+
+.brain-hotkey-name {
+  font-weight: 500;
+}
+
+.brain-hotkey-key {
+  font-family: var(--font-monospace);
+  background-color: var(--background-modifier-border);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+/* 搜索界面样式 */
+.brain-search-container {
+  padding: 16px;
+}
+
+.brain-search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 14px;
+}
+
+.brain-search-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.brain-search-options {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.brain-search-type-btn {
+  padding: 4px 8px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  background-color: var(--background-secondary);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.brain-search-type-btn:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-search-type-btn.active {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.brain-search-results {
+  margin-top: 16px;
+}
+
+.brain-search-result {
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.brain-search-result:hover {
+  background-color: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+}
+
+.brain-result-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-normal);
+}
+
+.brain-result-content {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.brain-result-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8em;
+  color: var(--text-faint);
+}
+
+.brain-result-score {
+  background-color: var(--background-modifier-border);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: var(--font-monospace);
+}
+
+.brain-result-source {
+  font-style: italic;
+}
+
+/* 问答界面样式 */
+.brain-qa-container {
+  padding: 16px;
+}
+
+.brain-qa-input {
+  width: 100%;
+  min-height: 60px;
+  padding: 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  resize: vertical;
+  font-family: var(--font-text);
+}
+
+.brain-qa-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.brain-qa-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.brain-qa-send-btn {
+  padding: 8px 16px;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.brain-qa-send-btn:hover {
+  background-color: var(--interactive-accent-hover);
+}
+
+.brain-qa-send-btn:disabled {
+  background-color: var(--background-modifier-border);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.brain-qa-response {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  border-left: 4px solid var(--interactive-accent);
+}
+
+.brain-qa-answer {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.brain-qa-confidence {
+  display: inline-block;
+  background-color: var(--background-modifier-border);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.brain-qa-sources {
+  margin-top: 12px;
+}
+
+.brain-qa-sources h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.brain-qa-source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.brain-qa-source-item {
+  padding: 6px 12px;
+  margin: 4px 0;
+  background-color: var(--background-primary);
+  border-radius: 4px;
+  font-size: 0.85em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.brain-qa-source-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.brain-qa-related {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.brain-qa-related h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.brain-related-question {
+  display: block;
+  padding: 6px 12px;
+  margin: 4px 0;
+  background-color: var(--background-primary);
+  border-radius: 4px;
+  color: var(--text-normal);
+  text-decoration: none;
+  font-size: 0.85em;
+  transition: background-color 0.2s;
+}
+
+.brain-related-question:hover {
+  background-color: var(--background-modifier-hover);
+  text-decoration: none;
+}
+
+/* 加载状态 */
+.brain-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: var(--text-muted);
+}
+
+.brain-loading::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--background-modifier-border);
+  border-top: 2px solid var(--interactive-accent);
+  border-radius: 50%;
+  animation: brain-spin 1s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes brain-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .brain-search-options {
+    flex-direction: column;
+  }
+  
+  .brain-qa-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .brain-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+ 
+ 
